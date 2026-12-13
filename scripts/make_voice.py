@@ -134,28 +134,40 @@ async def make_audio():
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     sem = asyncio.Semaphore(4)
 
-    async def one(part):
-        key = hashlib.sha1(f"{L['voice']}|{L['rate']}|{part['text']}".encode()).hexdigest()[:12]
-        path = AUDIO_DIR / f"{key}.mp3"
-        if not path.exists() or path.stat().st_size == 0:
-            async with sem:
-                tmp = path.with_suffix(".tmp.mp3")
-                for attempt in range(3):
-                    try:
-                        await edge_tts.Communicate(part["text"], L["voice"], rate=L["rate"]).save(str(tmp))
-                        break
-                    except Exception as e:  # network hiccup: try again
-                        if attempt == 2:
-                            raise
-                        print("  retrying:", e)
-                        await asyncio.sleep(2)
-                tmp.rename(path)
-        part["file"] = f"audio/{path.name}"
-        part["seconds"] = MP3(str(path)).info.length
+    def key_of(text):
+        return hashlib.sha1(f"{L['voice']}|{L['rate']}|{text}".encode()).hexdigest()[:12]
+
+    def length(path):
+        try:
+            return MP3(str(path)).info.length if path.stat().st_size > 0 else None
+        except Exception:
+            return None
+
+    async def record(text, path):
+        async with sem:
+            tmp = path.with_name(path.stem + ".part.mp3")
+            for attempt in range(4):
+                try:
+                    await edge_tts.Communicate(text, L["voice"], rate=L["rate"]).save(str(tmp))
+                    if length(tmp):
+                        tmp.replace(path)
+                        return
+                    print(f"  empty audio for {text!r}, trying again")
+                except Exception as e:  # network hiccup: try again
+                    print(f"  retrying {text!r}: {e}")
+                await asyncio.sleep(2 + attempt * 2)
+            raise RuntimeError(f"Could not record: {text!r}")
 
     all_parts = [p for b in beats for p in b["parts"]]
-    print(f"Recording {len(all_parts)} voice lines with {L['voice']} ...")
-    await asyncio.gather(*(one(p) for p in all_parts))
+    unique = {key_of(p["text"]): p["text"] for p in all_parts}  # each sentence is recorded only once
+    todo = [(t, AUDIO_DIR / f"{k}.mp3") for k, t in unique.items() if not length(AUDIO_DIR / f"{k}.mp3")]
+    print(f"{len(all_parts)} voice lines ({len(unique)} different), recording {len(todo)} with {L['voice']} ...")
+    await asyncio.gather(*(record(t, path) for t, path in todo))
+
+    for p in all_parts:
+        path = AUDIO_DIR / f"{key_of(p['text'])}.mp3"
+        p["file"] = f"audio/{path.name}"
+        p["seconds"] = length(path)
 
 
 if TEST:

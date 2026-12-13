@@ -6,7 +6,7 @@ name: Make video
 on:
   workflow_dispatch:
   push:
-    paths: ["lesson.json"]
+    paths: ["lesson.json", "scripts/**", "src/**", "public/**", ".github/workflows/**"]
 
 jobs:
   render:
