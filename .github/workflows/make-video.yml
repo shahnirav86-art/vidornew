@@ -1,0 +1,45 @@
+# Makes the video on GitHub's computers.
+# GitHub -> Actions tab -> "Make video" -> "Run workflow".
+# When it finishes, download "lesson-video" at the bottom of the run page.
+name: Make video
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["lesson.json"]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install emoji font and tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-color-emoji
+          pip install edge-tts mutagen
+          npm ci
+
+      - name: Record the voice (edge-tts)
+        run: python scripts/make_voice.py
+
+      - name: Render the video
+        run: npx remotion render Lesson out/lesson.mp4
+
+      - name: Render the thumbnail
+        run: npx remotion still Thumbnail out/thumbnail.png
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lesson-video
+          path: out/

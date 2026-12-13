@@ -1,0 +1,2237 @@
+{
+ "fps": 30,
+ "lesson": {
+  "channel": "English for Beginners",
+  "lessonNumber": 1,
+  "title": "My Morning Routine",
+  "nextLesson": "My School Day"
+ },
+ "beats": [
+  {
+   "type": "intro",
+   "data": {},
+   "parts": [
+    {
+     "text": "Hello, and welcome! This is English for Beginners, lesson 1: My Morning Routine.",
+     "file": null,
+     "seconds": 6.45,
+     "start": 10,
+     "frames": 194
+    },
+    {
+     "text": "Today, we learn twenty words about the morning. Then we make sentences, watch a short story, and learn one grammar rule.",
+     "file": null,
+     "seconds": 9.45,
+     "start": 212,
+     "frames": 284
+    },
+    {
+     "text": "Are you ready? Let's go!",
+     "file": null,
+     "seconds": 2.25,
+     "start": 504,
+     "frames": 68
+    }
+   ],
+   "durationInFrames": 607,
+   "id": "000-intro"
+  },
+  {
+   "type": "section",
+   "data": {
+    "part": 1,
+    "title": "Learn the words",
+    "emoji": "📚"
+   },
+   "parts": [
+    {
+     "text": "Part one. Let's learn the words! Look, listen, and say it with me.",
+     "file": null,
+     "seconds": 5.4,
+     "start": 10,
+     "frames": 162
+    }
+   ],
+   "durationInFrames": 202,
+   "id": "001-section"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 0,
+    "word": "wake up",
+    "emoji": "⏰",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Wake up.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 10,
+     "frames": 32
+    },
+    {
+     "text": "W, A, K, E. U, P.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 54,
+     "frames": 52
+    },
+    {
+     "text": "Wake up. Say it with me: wake up.",
+     "file": null,
+     "seconds": 2.9250000000000003,
+     "start": 118,
+     "frames": 88
+    }
+   ],
+   "durationInFrames": 266,
+   "id": "002-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 1,
+    "word": "bed",
+    "emoji": "🛏️",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Bed.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 10,
+     "frames": 23
+    },
+    {
+     "text": "B, E, D.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 45,
+     "frames": 32
+    },
+    {
+     "text": "Bed. Say it with me: bed.",
+     "file": null,
+     "seconds": 2.325,
+     "start": 89,
+     "frames": 70
+    }
+   ],
+   "durationInFrames": 219,
+   "id": "003-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 2,
+    "word": "morning",
+    "emoji": "🌅",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Morning.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 10,
+     "frames": 32
+    },
+    {
+     "text": "M, O, R, N, I, N, G.",
+     "file": null,
+     "seconds": 1.95,
+     "start": 54,
+     "frames": 59
+    },
+    {
+     "text": "Morning. Say it with me: morning.",
+     "file": null,
+     "seconds": 2.9250000000000003,
+     "start": 125,
+     "frames": 88
+    }
+   ],
+   "durationInFrames": 273,
+   "id": "004-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 3,
+    "word": "brush",
+    "emoji": "🪥",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Brush.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 10,
+     "frames": 27
+    },
+    {
+     "text": "B, R, U, S, H.",
+     "file": null,
+     "seconds": 1.5,
+     "start": 49,
+     "frames": 45
+    },
+    {
+     "text": "Brush. Say it with me: brush.",
+     "file": null,
+     "seconds": 2.625,
+     "start": 106,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 245,
+   "id": "005-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 4,
+    "word": "teeth",
+    "emoji": "🦷",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Teeth.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 10,
+     "frames": 27
+    },
+    {
+     "text": "T, E, E, T, H.",
+     "file": null,
+     "seconds": 1.5,
+     "start": 49,
+     "frames": 45
+    },
+    {
+     "text": "Teeth. Say it with me: teeth.",
+     "file": null,
+     "seconds": 2.625,
+     "start": 106,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 245,
+   "id": "006-word"
+  },
+  {
+   "type": "recap",
+   "data": {
+    "words": [
+     {
+      "word": "wake up",
+      "emoji": "⏰"
+     },
+     {
+      "word": "bed",
+      "emoji": "🛏️"
+     },
+     {
+      "word": "morning",
+      "emoji": "🌅"
+     },
+     {
+      "word": "brush",
+      "emoji": "🪥"
+     },
+     {
+      "word": "teeth",
+      "emoji": "🦷"
+     }
+    ]
+   },
+   "parts": [
+    {
+     "text": "Let's review!",
+     "file": null,
+     "seconds": 1.425,
+     "start": 10,
+     "frames": 43
+    },
+    {
+     "text": "Wake up.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 59,
+     "frames": 32
+    },
+    {
+     "text": "Bed.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 101,
+     "frames": 23
+    },
+    {
+     "text": "Morning.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 134,
+     "frames": 32
+    },
+    {
+     "text": "Brush.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 176,
+     "frames": 27
+    },
+    {
+     "text": "Teeth.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 213,
+     "frames": 27
+    }
+   ],
+   "durationInFrames": 270,
+   "id": "007-recap"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 5,
+    "word": "wash",
+    "emoji": "🚿",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Wash.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 10,
+     "frames": 25
+    },
+    {
+     "text": "W, A, S, H.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 47,
+     "frames": 39
+    },
+    {
+     "text": "Wash. Say it with me: wash.",
+     "file": null,
+     "seconds": 2.475,
+     "start": 98,
+     "frames": 75
+    }
+   ],
+   "durationInFrames": 233,
+   "id": "008-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 6,
+    "word": "face",
+    "emoji": "🙂",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Face.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 10,
+     "frames": 25
+    },
+    {
+     "text": "F, A, C, E.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 47,
+     "frames": 39
+    },
+    {
+     "text": "Face. Say it with me: face.",
+     "file": null,
+     "seconds": 2.475,
+     "start": 98,
+     "frames": 75
+    }
+   ],
+   "durationInFrames": 233,
+   "id": "009-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 7,
+    "word": "eat",
+    "emoji": "😋",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Eat.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 10,
+     "frames": 23
+    },
+    {
+     "text": "E, A, T.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 45,
+     "frames": 32
+    },
+    {
+     "text": "Eat. Say it with me: eat.",
+     "file": null,
+     "seconds": 2.325,
+     "start": 89,
+     "frames": 70
+    }
+   ],
+   "durationInFrames": 219,
+   "id": "010-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 8,
+    "word": "breakfast",
+    "emoji": "🍳",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Breakfast.",
+     "file": null,
+     "seconds": 1.2,
+     "start": 10,
+     "frames": 36
+    },
+    {
+     "text": "B, R, E, A, K, F, A, S, T.",
+     "file": null,
+     "seconds": 2.4,
+     "start": 58,
+     "frames": 72
+    },
+    {
+     "text": "Breakfast. Say it with me: breakfast.",
+     "file": null,
+     "seconds": 3.225,
+     "start": 142,
+     "frames": 97
+    }
+   ],
+   "durationInFrames": 299,
+   "id": "011-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 9,
+    "word": "bread",
+    "emoji": "🍞",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Bread.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 10,
+     "frames": 27
+    },
+    {
+     "text": "B, R, E, A, D.",
+     "file": null,
+     "seconds": 1.5,
+     "start": 49,
+     "frames": 45
+    },
+    {
+     "text": "Bread. Say it with me: bread.",
+     "file": null,
+     "seconds": 2.625,
+     "start": 106,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 245,
+   "id": "012-word"
+  },
+  {
+   "type": "recap",
+   "data": {
+    "words": [
+     {
+      "word": "wash",
+      "emoji": "🚿"
+     },
+     {
+      "word": "face",
+      "emoji": "🙂"
+     },
+     {
+      "word": "eat",
+      "emoji": "😋"
+     },
+     {
+      "word": "breakfast",
+      "emoji": "🍳"
+     },
+     {
+      "word": "bread",
+      "emoji": "🍞"
+     }
+    ]
+   },
+   "parts": [
+    {
+     "text": "Let's review!",
+     "file": null,
+     "seconds": 1.425,
+     "start": 10,
+     "frames": 43
+    },
+    {
+     "text": "Wash.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 59,
+     "frames": 25
+    },
+    {
+     "text": "Face.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 94,
+     "frames": 25
+    },
+    {
+     "text": "Eat.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 129,
+     "frames": 23
+    },
+    {
+     "text": "Breakfast.",
+     "file": null,
+     "seconds": 1.2,
+     "start": 162,
+     "frames": 36
+    },
+    {
+     "text": "Bread.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 208,
+     "frames": 27
+    }
+   ],
+   "durationInFrames": 265,
+   "id": "013-recap"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 10,
+    "word": "milk",
+    "emoji": "🥛",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Milk.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 10,
+     "frames": 25
+    },
+    {
+     "text": "M, I, L, K.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 47,
+     "frames": 39
+    },
+    {
+     "text": "Milk. Say it with me: milk.",
+     "file": null,
+     "seconds": 2.475,
+     "start": 98,
+     "frames": 75
+    }
+   ],
+   "durationInFrames": 233,
+   "id": "014-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 11,
+    "word": "drink",
+    "emoji": "🥤",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Drink.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 10,
+     "frames": 27
+    },
+    {
+     "text": "D, R, I, N, K.",
+     "file": null,
+     "seconds": 1.5,
+     "start": 49,
+     "frames": 45
+    },
+    {
+     "text": "Drink. Say it with me: drink.",
+     "file": null,
+     "seconds": 2.625,
+     "start": 106,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 245,
+   "id": "015-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 12,
+    "word": "clothes",
+    "emoji": "👕",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Clothes.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 10,
+     "frames": 32
+    },
+    {
+     "text": "C, L, O, T, H, E, S.",
+     "file": null,
+     "seconds": 1.95,
+     "start": 54,
+     "frames": 59
+    },
+    {
+     "text": "Clothes. Say it with me: clothes.",
+     "file": null,
+     "seconds": 2.9250000000000003,
+     "start": 125,
+     "frames": 88
+    }
+   ],
+   "durationInFrames": 273,
+   "id": "016-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 13,
+    "word": "wear",
+    "emoji": "👖",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Wear.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 10,
+     "frames": 25
+    },
+    {
+     "text": "W, E, A, R.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 47,
+     "frames": 39
+    },
+    {
+     "text": "Wear. Say it with me: wear.",
+     "file": null,
+     "seconds": 2.475,
+     "start": 98,
+     "frames": 75
+    }
+   ],
+   "durationInFrames": 233,
+   "id": "017-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 14,
+    "word": "bag",
+    "emoji": "🎒",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Bag.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 10,
+     "frames": 23
+    },
+    {
+     "text": "B, A, G.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 45,
+     "frames": 32
+    },
+    {
+     "text": "Bag. Say it with me: bag.",
+     "file": null,
+     "seconds": 2.325,
+     "start": 89,
+     "frames": 70
+    }
+   ],
+   "durationInFrames": 219,
+   "id": "018-word"
+  },
+  {
+   "type": "recap",
+   "data": {
+    "words": [
+     {
+      "word": "milk",
+      "emoji": "🥛"
+     },
+     {
+      "word": "drink",
+      "emoji": "🥤"
+     },
+     {
+      "word": "clothes",
+      "emoji": "👕"
+     },
+     {
+      "word": "wear",
+      "emoji": "👖"
+     },
+     {
+      "word": "bag",
+      "emoji": "🎒"
+     }
+    ]
+   },
+   "parts": [
+    {
+     "text": "Let's review!",
+     "file": null,
+     "seconds": 1.425,
+     "start": 10,
+     "frames": 43
+    },
+    {
+     "text": "Milk.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 59,
+     "frames": 25
+    },
+    {
+     "text": "Drink.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 94,
+     "frames": 27
+    },
+    {
+     "text": "Clothes.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 131,
+     "frames": 32
+    },
+    {
+     "text": "Wear.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 173,
+     "frames": 25
+    },
+    {
+     "text": "Bag.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 208,
+     "frames": 23
+    }
+   ],
+   "durationInFrames": 261,
+   "id": "019-recap"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 15,
+    "word": "school",
+    "emoji": "🏫",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "School.",
+     "file": null,
+     "seconds": 0.9750000000000001,
+     "start": 10,
+     "frames": 30
+    },
+    {
+     "text": "S, C, H, O, O, L.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 52,
+     "frames": 52
+    },
+    {
+     "text": "School. Say it with me: school.",
+     "file": null,
+     "seconds": 2.775,
+     "start": 116,
+     "frames": 84
+    }
+   ],
+   "durationInFrames": 260,
+   "id": "020-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 16,
+    "word": "walk",
+    "emoji": "🚶",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Walk.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 10,
+     "frames": 25
+    },
+    {
+     "text": "W, A, L, K.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 47,
+     "frames": 39
+    },
+    {
+     "text": "Walk. Say it with me: walk.",
+     "file": null,
+     "seconds": 2.475,
+     "start": 98,
+     "frames": 75
+    }
+   ],
+   "durationInFrames": 233,
+   "id": "021-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 17,
+    "word": "bus",
+    "emoji": "🚌",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Bus.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 10,
+     "frames": 23
+    },
+    {
+     "text": "B, U, S.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 45,
+     "frames": 32
+    },
+    {
+     "text": "Bus. Say it with me: bus.",
+     "file": null,
+     "seconds": 2.325,
+     "start": 89,
+     "frames": 70
+    }
+   ],
+   "durationInFrames": 219,
+   "id": "022-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 18,
+    "word": "friend",
+    "emoji": "👫",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Friend.",
+     "file": null,
+     "seconds": 0.9750000000000001,
+     "start": 10,
+     "frames": 30
+    },
+    {
+     "text": "F, R, I, E, N, D.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 52,
+     "frames": 52
+    },
+    {
+     "text": "Friend. Say it with me: friend.",
+     "file": null,
+     "seconds": 2.775,
+     "start": 116,
+     "frames": 84
+    }
+   ],
+   "durationInFrames": 260,
+   "id": "023-word"
+  },
+  {
+   "type": "word",
+   "data": {
+    "index": 19,
+    "word": "happy",
+    "emoji": "😄",
+    "total": 20
+   },
+   "parts": [
+    {
+     "text": "Happy.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 10,
+     "frames": 27
+    },
+    {
+     "text": "H, A, P, P, Y.",
+     "file": null,
+     "seconds": 1.5,
+     "start": 49,
+     "frames": 45
+    },
+    {
+     "text": "Happy. Say it with me: happy.",
+     "file": null,
+     "seconds": 2.625,
+     "start": 106,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 245,
+   "id": "024-word"
+  },
+  {
+   "type": "recap",
+   "data": {
+    "words": [
+     {
+      "word": "school",
+      "emoji": "🏫"
+     },
+     {
+      "word": "walk",
+      "emoji": "🚶"
+     },
+     {
+      "word": "bus",
+      "emoji": "🚌"
+     },
+     {
+      "word": "friend",
+      "emoji": "👫"
+     },
+     {
+      "word": "happy",
+      "emoji": "😄"
+     }
+    ]
+   },
+   "parts": [
+    {
+     "text": "Let's review!",
+     "file": null,
+     "seconds": 1.425,
+     "start": 10,
+     "frames": 43
+    },
+    {
+     "text": "School.",
+     "file": null,
+     "seconds": 0.9750000000000001,
+     "start": 59,
+     "frames": 30
+    },
+    {
+     "text": "Walk.",
+     "file": null,
+     "seconds": 0.825,
+     "start": 99,
+     "frames": 25
+    },
+    {
+     "text": "Bus.",
+     "file": null,
+     "seconds": 0.75,
+     "start": 134,
+     "frames": 23
+    },
+    {
+     "text": "Friend.",
+     "file": null,
+     "seconds": 0.9750000000000001,
+     "start": 167,
+     "frames": 30
+    },
+    {
+     "text": "Happy.",
+     "file": null,
+     "seconds": 0.8999999999999999,
+     "start": 207,
+     "frames": 27
+    }
+   ],
+   "durationInFrames": 264,
+   "id": "025-recap"
+  },
+  {
+   "type": "section",
+   "data": {
+    "part": 2,
+    "title": "Let's write",
+    "emoji": "✏️"
+   },
+   "parts": [
+    {
+     "text": "Part two. Now let's write! Get your pencil and notebook. Watch the pencil, and write with me.",
+     "file": null,
+     "seconds": 7.425,
+     "start": 10,
+     "frames": 223
+    }
+   ],
+   "durationInFrames": 263,
+   "id": "026-section"
+  },
+  {
+   "type": "write",
+   "data": {
+    "word": "bed"
+   },
+   "parts": [
+    {
+     "text": "B, E, D.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 10,
+     "frames": 32
+    },
+    {
+     "text": "Bed!",
+     "file": null,
+     "seconds": 0.75,
+     "start": 52,
+     "frames": 23
+    }
+   ],
+   "durationInFrames": 120,
+   "id": "027-write"
+  },
+  {
+   "type": "write",
+   "data": {
+    "word": "milk"
+   },
+   "parts": [
+    {
+     "text": "M, I, L, K.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 10,
+     "frames": 39
+    },
+    {
+     "text": "Milk!",
+     "file": null,
+     "seconds": 0.825,
+     "start": 59,
+     "frames": 25
+    }
+   ],
+   "durationInFrames": 129,
+   "id": "028-write"
+  },
+  {
+   "type": "write",
+   "data": {
+    "word": "bag"
+   },
+   "parts": [
+    {
+     "text": "B, A, G.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 10,
+     "frames": 32
+    },
+    {
+     "text": "Bag!",
+     "file": null,
+     "seconds": 0.75,
+     "start": 52,
+     "frames": 23
+    }
+   ],
+   "durationInFrames": 120,
+   "id": "029-write"
+  },
+  {
+   "type": "write",
+   "data": {
+    "word": "bus"
+   },
+   "parts": [
+    {
+     "text": "B, U, S.",
+     "file": null,
+     "seconds": 1.05,
+     "start": 10,
+     "frames": 32
+    },
+    {
+     "text": "Bus!",
+     "file": null,
+     "seconds": 0.75,
+     "start": 52,
+     "frames": 23
+    }
+   ],
+   "durationInFrames": 120,
+   "id": "030-write"
+  },
+  {
+   "type": "write",
+   "data": {
+    "word": "face"
+   },
+   "parts": [
+    {
+     "text": "F, A, C, E.",
+     "file": null,
+     "seconds": 1.275,
+     "start": 10,
+     "frames": 39
+    },
+    {
+     "text": "Face!",
+     "file": null,
+     "seconds": 0.825,
+     "start": 59,
+     "frames": 25
+    }
+   ],
+   "durationInFrames": 129,
+   "id": "031-write"
+  },
+  {
+   "type": "writePrompt",
+   "data": {
+    "words": [
+     {
+      "word": "wake up",
+      "emoji": "⏰"
+     },
+     {
+      "word": "bed",
+      "emoji": "🛏️"
+     },
+     {
+      "word": "morning",
+      "emoji": "🌅"
+     },
+     {
+      "word": "brush",
+      "emoji": "🪥"
+     },
+     {
+      "word": "teeth",
+      "emoji": "🦷"
+     },
+     {
+      "word": "wash",
+      "emoji": "🚿"
+     },
+     {
+      "word": "face",
+      "emoji": "🙂"
+     },
+     {
+      "word": "eat",
+      "emoji": "😋"
+     },
+     {
+      "word": "breakfast",
+      "emoji": "🍳"
+     },
+     {
+      "word": "bread",
+      "emoji": "🍞"
+     },
+     {
+      "word": "milk",
+      "emoji": "🥛"
+     },
+     {
+      "word": "drink",
+      "emoji": "🥤"
+     },
+     {
+      "word": "clothes",
+      "emoji": "👕"
+     },
+     {
+      "word": "wear",
+      "emoji": "👖"
+     },
+     {
+      "word": "bag",
+      "emoji": "🎒"
+     },
+     {
+      "word": "school",
+      "emoji": "🏫"
+     },
+     {
+      "word": "walk",
+      "emoji": "🚶"
+     },
+     {
+      "word": "bus",
+      "emoji": "🚌"
+     },
+     {
+      "word": "friend",
+      "emoji": "👫"
+     },
+     {
+      "word": "happy",
+      "emoji": "😄"
+     }
+    ]
+   },
+   "parts": [
+    {
+     "text": "Great job! Now pause the video, and write all twenty words in your notebook.",
+     "file": null,
+     "seconds": 6.15,
+     "start": 10,
+     "frames": 185
+    }
+   ],
+   "durationInFrames": 285,
+   "id": "032-writePrompt"
+  },
+  {
+   "type": "section",
+   "data": {
+    "part": 3,
+    "title": "Make sentences",
+    "emoji": "💬"
+   },
+   "parts": [
+    {
+     "text": "Part three. Now we use our words to make sentences. Listen, and repeat.",
+     "file": null,
+     "seconds": 5.775,
+     "start": 10,
+     "frames": 174
+    }
+   ],
+   "durationInFrames": 214,
+   "id": "033-section"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I wake up in the morning.",
+    "highlight": [
+     "wake up",
+     "morning"
+    ],
+    "emoji": "⏰"
+   },
+   "parts": [
+    {
+     "text": "I wake up in the morning.",
+     "file": null,
+     "seconds": 2.325,
+     "start": 10,
+     "frames": 70
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 95,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 239,
+   "id": "034-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I get out of bed.",
+    "highlight": [
+     "bed"
+    ],
+    "emoji": "🛏️"
+   },
+   "parts": [
+    {
+     "text": "I get out of bed.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 10,
+     "frames": 52
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 77,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 221,
+   "id": "035-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I brush my teeth.",
+    "highlight": [
+     "brush",
+     "teeth"
+    ],
+    "emoji": "🪥"
+   },
+   "parts": [
+    {
+     "text": "I brush my teeth.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 10,
+     "frames": 52
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 77,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 221,
+   "id": "036-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I wash my face.",
+    "highlight": [
+     "wash",
+     "face"
+    ],
+    "emoji": "🚿"
+   },
+   "parts": [
+    {
+     "text": "I wash my face.",
+     "file": null,
+     "seconds": 1.575,
+     "start": 10,
+     "frames": 48
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 73,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 217,
+   "id": "037-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I eat bread for breakfast.",
+    "highlight": [
+     "eat",
+     "bread",
+     "breakfast"
+    ],
+    "emoji": "🍞"
+   },
+   "parts": [
+    {
+     "text": "I eat bread for breakfast.",
+     "file": null,
+     "seconds": 2.4,
+     "start": 10,
+     "frames": 72
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 97,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 241,
+   "id": "038-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I drink milk.",
+    "highlight": [
+     "drink",
+     "milk"
+    ],
+    "emoji": "🥛"
+   },
+   "parts": [
+    {
+     "text": "I drink milk.",
+     "file": null,
+     "seconds": 1.425,
+     "start": 10,
+     "frames": 43
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 68,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 212,
+   "id": "039-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I wear my clothes.",
+    "highlight": [
+     "wear",
+     "clothes"
+    ],
+    "emoji": "👕"
+   },
+   "parts": [
+    {
+     "text": "I wear my clothes.",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 10,
+     "frames": 54
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 79,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 223,
+   "id": "040-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I take my bag to school.",
+    "highlight": [
+     "bag",
+     "school"
+    ],
+    "emoji": "🎒"
+   },
+   "parts": [
+    {
+     "text": "I take my bag to school.",
+     "file": null,
+     "seconds": 2.25,
+     "start": 10,
+     "frames": 68
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 93,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 237,
+   "id": "041-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I walk to the bus.",
+    "highlight": [
+     "walk",
+     "bus"
+    ],
+    "emoji": "🚌"
+   },
+   "parts": [
+    {
+     "text": "I walk to the bus.",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 10,
+     "frames": 54
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 79,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 223,
+   "id": "042-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I see my friend.",
+    "highlight": [
+     "friend"
+    ],
+    "emoji": "👫"
+   },
+   "parts": [
+    {
+     "text": "I see my friend.",
+     "file": null,
+     "seconds": 1.65,
+     "start": 10,
+     "frames": 50
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 75,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 219,
+   "id": "043-sentence"
+  },
+  {
+   "type": "sentence",
+   "data": {
+    "text": "I am happy!",
+    "highlight": [
+     "happy"
+    ],
+    "emoji": "😄"
+   },
+   "parts": [
+    {
+     "text": "I am happy!",
+     "file": null,
+     "seconds": 1.275,
+     "start": 10,
+     "frames": 39
+    },
+    {
+     "text": "Your turn. Say it!",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 64,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 208,
+   "id": "044-sentence"
+  },
+  {
+   "type": "section",
+   "data": {
+    "part": 4,
+    "title": "Story time: Tom's Morning",
+    "emoji": "📖"
+   },
+   "parts": [
+    {
+     "text": "Part four. Story time! Tom's Morning.",
+     "file": null,
+     "seconds": 3.225,
+     "start": 10,
+     "frames": 97
+    }
+   ],
+   "durationInFrames": 142,
+   "id": "045-section"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "This is Tom. Tom wakes up in the morning.",
+    "highlight": [
+     "wakes up",
+     "morning"
+    ],
+    "scene": "bedroom",
+    "props": [
+     "⏰",
+     "🌅"
+    ]
+   },
+   "parts": [
+    {
+     "text": "This is Tom. Tom wakes up in the morning.",
+     "file": null,
+     "seconds": 3.525,
+     "start": 10,
+     "frames": 106
+    }
+   ],
+   "durationInFrames": 156,
+   "id": "046-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "He gets out of bed.",
+    "highlight": [
+     "bed"
+    ],
+    "scene": "bedroom",
+    "props": [
+     "🛏️"
+    ]
+   },
+   "parts": [
+    {
+     "text": "He gets out of bed.",
+     "file": null,
+     "seconds": 1.875,
+     "start": 10,
+     "frames": 57
+    }
+   ],
+   "durationInFrames": 107,
+   "id": "047-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "He brushes his teeth and washes his face.",
+    "highlight": [
+     "brushes",
+     "teeth",
+     "washes",
+     "face"
+    ],
+    "scene": "bathroom",
+    "props": [
+     "🪥",
+     "🫧"
+    ]
+   },
+   "parts": [
+    {
+     "text": "He brushes his teeth and washes his face.",
+     "file": null,
+     "seconds": 3.525,
+     "start": 10,
+     "frames": 106
+    }
+   ],
+   "durationInFrames": 156,
+   "id": "048-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "Tom eats bread for breakfast.",
+    "highlight": [
+     "eats",
+     "bread",
+     "breakfast"
+    ],
+    "scene": "kitchen",
+    "props": [
+     "🍞",
+     "🍳"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Tom eats bread for breakfast.",
+     "file": null,
+     "seconds": 2.625,
+     "start": 10,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 129,
+   "id": "049-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "He drinks milk. Yum!",
+    "highlight": [
+     "drinks",
+     "milk"
+    ],
+    "scene": "kitchen",
+    "props": [
+     "🥛"
+    ]
+   },
+   "parts": [
+    {
+     "text": "He drinks milk. Yum!",
+     "file": null,
+     "seconds": 1.95,
+     "start": 10,
+     "frames": 59
+    }
+   ],
+   "durationInFrames": 109,
+   "id": "050-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "He wears his school clothes and takes his bag.",
+    "highlight": [
+     "wears",
+     "clothes",
+     "bag"
+    ],
+    "scene": "bedroom",
+    "props": [
+     "👕",
+     "🎒"
+    ]
+   },
+   "parts": [
+    {
+     "text": "He wears his school clothes and takes his bag.",
+     "file": null,
+     "seconds": 3.9,
+     "start": 10,
+     "frames": 117
+    }
+   ],
+   "durationInFrames": 167,
+   "id": "051-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "Tom walks to the bus.",
+    "highlight": [
+     "walks",
+     "bus"
+    ],
+    "scene": "street",
+    "props": [
+     "🚌",
+     "🐦"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Tom walks to the bus.",
+     "file": null,
+     "seconds": 2.025,
+     "start": 10,
+     "frames": 61
+    }
+   ],
+   "durationInFrames": 111,
+   "id": "052-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "On the bus, he sees his friend Sam. Hi, Sam! Hi, Tom!",
+    "highlight": [
+     "friend"
+    ],
+    "scene": "bus",
+    "props": [
+     "👋"
+    ],
+    "friend": true
+   },
+   "parts": [
+    {
+     "text": "On the bus, he sees his friend Sam. Hi, Sam! Hi, Tom!",
+     "file": null,
+     "seconds": 4.425,
+     "start": 10,
+     "frames": 133
+    }
+   ],
+   "durationInFrames": 183,
+   "id": "053-story"
+  },
+  {
+   "type": "story",
+   "data": {
+    "text": "Tom is happy!",
+    "highlight": [
+     "happy"
+    ],
+    "scene": "bus",
+    "props": [
+     "✨",
+     "😄"
+    ],
+    "friend": true
+   },
+   "parts": [
+    {
+     "text": "Tom is happy!",
+     "file": null,
+     "seconds": 1.425,
+     "start": 10,
+     "frames": 43
+    }
+   ],
+   "durationInFrames": 93,
+   "id": "054-story"
+  },
+  {
+   "type": "storyEnd",
+   "data": {},
+   "parts": [
+    {
+     "text": "The end! Did you understand the story? Great!",
+     "file": null,
+     "seconds": 3.825,
+     "start": 10,
+     "frames": 115
+    }
+   ],
+   "durationInFrames": 170,
+   "id": "055-storyEnd"
+  },
+  {
+   "type": "section",
+   "data": {
+    "part": 5,
+    "title": "Grammar",
+    "emoji": "⭐"
+   },
+   "parts": [
+    {
+     "text": "Part five. Grammar time!",
+     "file": null,
+     "seconds": 2.25,
+     "start": 10,
+     "frames": 68
+    }
+   ],
+   "durationInFrames": 108,
+   "id": "056-section"
+  },
+  {
+   "type": "grammarNotice",
+   "data": {},
+   "parts": [
+    {
+     "text": "Did you notice something?",
+     "file": null,
+     "seconds": 2.325,
+     "start": 10,
+     "frames": 70
+    },
+    {
+     "text": "In the sentences, we said: I eat.",
+     "file": null,
+     "seconds": 2.9250000000000003,
+     "start": 90,
+     "frames": 88
+    },
+    {
+     "text": "But in the story, we said: he eats.",
+     "file": null,
+     "seconds": 3.075,
+     "start": 193,
+     "frames": 93
+    },
+    {
+     "text": "Why?",
+     "file": null,
+     "seconds": 0.75,
+     "start": 301,
+     "frames": 23
+    }
+   ],
+   "durationInFrames": 369,
+   "id": "057-grammarNotice"
+  },
+  {
+   "type": "grammarRule",
+   "data": {
+    "suffix": "s"
+   },
+   "parts": [
+    {
+     "text": "Here is the rule. When we talk about he, she, or it, we add S to the verb.",
+     "file": null,
+     "seconds": 6.0,
+     "start": 10,
+     "frames": 180
+    }
+   ],
+   "durationInFrames": 235,
+   "id": "058-grammarRule"
+  },
+  {
+   "type": "grammarTable",
+   "data": {
+    "rows": [
+     [
+      "I eat",
+      "He eats"
+     ],
+     [
+      "I drink",
+      "He drinks"
+     ],
+     [
+      "I walk",
+      "He walks"
+     ],
+     [
+      "I wear",
+      "He wears"
+     ],
+     [
+      "I wake up",
+      "He wakes up"
+     ]
+    ],
+    "suffix": "s"
+   },
+   "parts": [
+    {
+     "text": "I eat. He eats.",
+     "file": null,
+     "seconds": 1.575,
+     "start": 10,
+     "frames": 48
+    },
+    {
+     "text": "I drink. He drinks.",
+     "file": null,
+     "seconds": 1.875,
+     "start": 78,
+     "frames": 57
+    },
+    {
+     "text": "I walk. He walks.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 155,
+     "frames": 52
+    },
+    {
+     "text": "I wear. He wears.",
+     "file": null,
+     "seconds": 1.7249999999999999,
+     "start": 227,
+     "frames": 52
+    },
+    {
+     "text": "I wake up. He wakes up.",
+     "file": null,
+     "seconds": 2.175,
+     "start": 299,
+     "frames": 66
+    }
+   ],
+   "durationInFrames": 415,
+   "id": "059-grammarTable"
+  },
+  {
+   "type": "grammarTable",
+   "data": {
+    "rows": [
+     [
+      "I brush",
+      "He brushes"
+     ],
+     [
+      "I wash",
+      "He washes"
+     ]
+    ],
+    "suffix": "es"
+   },
+   "parts": [
+    {
+     "text": "But look at these words. They end in S, H. For these, we add E, S.",
+     "file": null,
+     "seconds": 5.4,
+     "start": 10,
+     "frames": 162
+    },
+    {
+     "text": "I brush. He brushes.",
+     "file": null,
+     "seconds": 1.95,
+     "start": 187,
+     "frames": 59
+    },
+    {
+     "text": "I wash. He washes.",
+     "file": null,
+     "seconds": 1.7999999999999998,
+     "start": 266,
+     "frames": 54
+    }
+   ],
+   "durationInFrames": 370,
+   "id": "060-grammarTable"
+  },
+  {
+   "type": "grammarSummary",
+   "data": {},
+   "parts": [
+    {
+     "text": "So remember: he, she, it, add S. If the verb ends in S H, C H, S, or X, add E S.",
+     "file": null,
+     "seconds": 6.45,
+     "start": 10,
+     "frames": 194
+    }
+   ],
+   "durationInFrames": 264,
+   "id": "061-grammarSummary"
+  },
+  {
+   "type": "section",
+   "data": {
+    "part": 6,
+    "title": "Quiz time!",
+    "emoji": "❓"
+   },
+   "parts": [
+    {
+     "text": "Part six. Quiz time! Choose the right word.",
+     "file": null,
+     "seconds": 3.6750000000000003,
+     "start": 10,
+     "frames": 111
+    }
+   ],
+   "durationInFrames": 151,
+   "id": "062-section"
+  },
+  {
+   "type": "quiz",
+   "data": {
+    "question": "Tom ___ bread.",
+    "options": [
+     "eat",
+     "eats"
+    ],
+    "answer": "eats",
+    "number": 1
+   },
+   "parts": [
+    {
+     "text": "Number 1. Tom blank bread. Eat, or eats?",
+     "file": null,
+     "seconds": 3.45,
+     "start": 10,
+     "frames": 104
+    },
+    {
+     "text": "Tom eats bread. Well done!",
+     "file": null,
+     "seconds": 2.4,
+     "start": 264,
+     "frames": 72
+    }
+   ],
+   "durationInFrames": 381,
+   "id": "063-quiz"
+  },
+  {
+   "type": "quiz",
+   "data": {
+    "question": "I ___ my teeth.",
+    "options": [
+     "brush",
+     "brushes"
+    ],
+    "answer": "brush",
+    "number": 2
+   },
+   "parts": [
+    {
+     "text": "Number 2. I blank my teeth. Brush, or brushes?",
+     "file": null,
+     "seconds": 3.9,
+     "start": 10,
+     "frames": 117
+    },
+    {
+     "text": "I brush my teeth. Well done!",
+     "file": null,
+     "seconds": 2.5500000000000003,
+     "start": 277,
+     "frames": 77
+    }
+   ],
+   "durationInFrames": 399,
+   "id": "064-quiz"
+  },
+  {
+   "type": "quiz",
+   "data": {
+    "question": "She ___ her face.",
+    "options": [
+     "wash",
+     "washes"
+    ],
+    "answer": "washes",
+    "number": 3
+   },
+   "parts": [
+    {
+     "text": "Number 3. She blank her face. Wash, or washes?",
+     "file": null,
+     "seconds": 3.9,
+     "start": 10,
+     "frames": 117
+    },
+    {
+     "text": "She washes her face. Well done!",
+     "file": null,
+     "seconds": 2.775,
+     "start": 277,
+     "frames": 84
+    }
+   ],
+   "durationInFrames": 406,
+   "id": "065-quiz"
+  },
+  {
+   "type": "quiz",
+   "data": {
+    "question": "We ___ to the bus.",
+    "options": [
+     "walk",
+     "walks"
+    ],
+    "answer": "walk",
+    "number": 4
+   },
+   "parts": [
+    {
+     "text": "Number 4. We blank to the bus. Walk, or walks?",
+     "file": null,
+     "seconds": 3.9,
+     "start": 10,
+     "frames": 117
+    },
+    {
+     "text": "We walk to the bus. Well done!",
+     "file": null,
+     "seconds": 2.7,
+     "start": 277,
+     "frames": 81
+    }
+   ],
+   "durationInFrames": 403,
+   "id": "066-quiz"
+  },
+  {
+   "type": "outro",
+   "data": {
+    "nextLesson": "My School Day"
+   },
+   "parts": [
+    {
+     "text": "Great job today! You learned twenty new words, made sentences, read a story, and learned a grammar rule.",
+     "file": null,
+     "seconds": 8.25,
+     "start": 10,
+     "frames": 248
+    },
+    {
+     "text": "Practice at home, and tell your friend about your morning!",
+     "file": null,
+     "seconds": 4.8,
+     "start": 266,
+     "frames": 144
+    },
+    {
+     "text": "See you in lesson 2. Bye-bye!",
+     "file": null,
+     "seconds": 2.625,
+     "start": 418,
+     "frames": 79
+    }
+   ],
+   "durationInFrames": 572,
+   "id": "067-outro"
+  }
+ ]
+}
