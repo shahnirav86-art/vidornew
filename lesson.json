@@ -1,0 +1,81 @@
+{
+  "channel": "English for Beginners",
+  "lessonNumber": 1,
+  "title": "My Morning Routine",
+  "nextLesson": "My School Day",
+  "voice": "en-US-JennyNeural",
+  "rate": "-15%",
+
+  "words": [
+    { "word": "wake up",   "emoji": "⏰" },
+    { "word": "bed",       "emoji": "🛏️" },
+    { "word": "morning",   "emoji": "🌅" },
+    { "word": "brush",     "emoji": "🪥" },
+    { "word": "teeth",     "emoji": "🦷" },
+    { "word": "wash",      "emoji": "🚿" },
+    { "word": "face",      "emoji": "🙂" },
+    { "word": "eat",       "emoji": "😋" },
+    { "word": "breakfast", "emoji": "🍳" },
+    { "word": "bread",     "emoji": "🍞" },
+    { "word": "milk",      "emoji": "🥛" },
+    { "word": "drink",     "emoji": "🥤" },
+    { "word": "clothes",   "emoji": "👕" },
+    { "word": "wear",      "emoji": "👖" },
+    { "word": "bag",       "emoji": "🎒" },
+    { "word": "school",    "emoji": "🏫" },
+    { "word": "walk",      "emoji": "🚶" },
+    { "word": "bus",       "emoji": "🚌" },
+    { "word": "friend",    "emoji": "👫" },
+    { "word": "happy",     "emoji": "😄" }
+  ],
+
+  "writingWords": ["bed", "milk", "bag", "bus", "face"],
+
+  "sentences": [
+    { "text": "I wake up in the morning.",    "highlight": ["wake up", "morning"],           "emoji": "⏰" },
+    { "text": "I get out of bed.",            "highlight": ["bed"],                          "emoji": "🛏️" },
+    { "text": "I brush my teeth.",            "highlight": ["brush", "teeth"],               "emoji": "🪥" },
+    { "text": "I wash my face.",              "highlight": ["wash", "face"],                 "emoji": "🚿" },
+    { "text": "I eat bread for breakfast.",   "highlight": ["eat", "bread", "breakfast"],    "emoji": "🍞" },
+    { "text": "I drink milk.",                "highlight": ["drink", "milk"],                "emoji": "🥛" },
+    { "text": "I wear my clothes.",           "highlight": ["wear", "clothes"],              "emoji": "👕" },
+    { "text": "I take my bag to school.",     "highlight": ["bag", "school"],                "emoji": "🎒" },
+    { "text": "I walk to the bus.",           "highlight": ["walk", "bus"],                  "emoji": "🚌" },
+    { "text": "I see my friend.",             "highlight": ["friend"],                       "emoji": "👫" },
+    { "text": "I am happy!",                  "highlight": ["happy"],                        "emoji": "😄" }
+  ],
+
+  "storyTitle": "Tom's Morning",
+  "story": [
+    { "text": "This is Tom. Tom wakes up in the morning.",     "highlight": ["wakes up", "morning"],          "scene": "bedroom",  "props": ["⏰", "🌅"] },
+    { "text": "He gets out of bed.",                           "highlight": ["bed"],                          "scene": "bedroom",  "props": ["🛏️"] },
+    { "text": "He brushes his teeth and washes his face.",     "highlight": ["brushes", "teeth", "washes", "face"], "scene": "bathroom", "props": ["🪥", "🫧"] },
+    { "text": "Tom eats bread for breakfast.",                 "highlight": ["eats", "bread", "breakfast"],   "scene": "kitchen",  "props": ["🍞", "🍳"] },
+    { "text": "He drinks milk. Yum!",                          "highlight": ["drinks", "milk"],               "scene": "kitchen",  "props": ["🥛"] },
+    { "text": "He wears his school clothes and takes his bag.", "highlight": ["wears", "clothes", "bag"],     "scene": "bedroom",  "props": ["👕", "🎒"] },
+    { "text": "Tom walks to the bus.",                         "highlight": ["walks", "bus"],                 "scene": "street",   "props": ["🚌", "🐦"] },
+    { "text": "On the bus, he sees his friend Sam. Hi, Sam! Hi, Tom!", "highlight": ["friend"],               "scene": "bus",      "props": ["👋"], "friend": true },
+    { "text": "Tom is happy!",                                 "highlight": ["happy"],                        "scene": "bus",      "props": ["✨", "😄"], "friend": true }
+  ],
+
+  "grammar": {
+    "addS": [
+      ["I eat", "He eats"],
+      ["I drink", "He drinks"],
+      ["I walk", "He walks"],
+      ["I wear", "He wears"],
+      ["I wake up", "He wakes up"]
+    ],
+    "addEs": [
+      ["I brush", "He brushes"],
+      ["I wash", "He washes"]
+    ]
+  },
+
+  "quiz": [
+    { "question": "Tom ___ bread.",     "options": ["eat", "eats"],       "answer": "eats" },
+    { "question": "I ___ my teeth.",    "options": ["brush", "brushes"],  "answer": "brush" },
+    { "question": "She ___ her face.",  "options": ["wash", "washes"],    "answer": "washes" },
+    { "question": "We ___ to the bus.", "options": ["walk", "walks"],     "answer": "walk" }
+  ]
+}

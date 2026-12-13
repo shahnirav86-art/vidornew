@@ -1,0 +1,23 @@
+{
+  "name": "english-lesson-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated English lessons for YouTube, made with Remotion + edge-tts",
+  "scripts": {
+    "voice": "python3 scripts/make_voice.py",
+    "studio": "remotion studio",
+    "render": "remotion render Lesson out/lesson.mp4",
+    "thumbnail": "remotion still Thumbnail out/thumbnail.png",
+    "build": "npm run voice && npm run render && npm run thumbnail"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
